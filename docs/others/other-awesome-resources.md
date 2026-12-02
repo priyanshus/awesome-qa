@@ -1,4 +1,10 @@
-## Testing in Production
+---
+title: Testing in Production
+description: Resources on testing in production, fault injection and safe releases.
+nav_order: 13
+---
+
+# Testing in Production
 
 **Blogs**
 * [Testing in Production, the safe way](https://copyconstruct.medium.com/testing-in-production-the-safe-way-18ca102d0ef1)

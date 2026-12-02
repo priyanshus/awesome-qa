@@ -1,4 +1,11 @@
-## Responsibilities
+---
+title: Tester's Responsibilities
+description: What a software tester or QA engineer is responsible for on a team.
+nav_order: 4
+parent: Introduction
+---
+
+# Responsibilities
 
 > "Dear Programmer, My job is to help you look good. My job is to support you as you create quality; to ease that burden instead of adding to it." - James Bach
 

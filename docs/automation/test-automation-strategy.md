@@ -1,4 +1,11 @@
-### Test Automation Strategy
+---
+title: Test Automation Strategy
+description: How to plan a test automation strategy: the test pyramid, what to automate and what not to.
+nav_order: 1
+parent: Automation
+---
+
+# Test Automation Strategy
 
 **Blogs**
 * [TestPyramid](https://martinfowler.com/bliki/TestPyramid.html) - Test Pyramid By Martin Fowler

@@ -1,4 +1,11 @@
-### Test Classifications
+---
+title: Test Classifications
+description: Types of software testing: functional, non-functional, black box, white box and more.
+nav_order: 2
+parent: Introduction
+---
+
+# Test Classifications
 
 ## Integration Test
 * [Integration Test](https://martinfowler.com/bliki/IntegrationTest.html) - Introduction to Integration Test and it's purpose by Martin Fowler.

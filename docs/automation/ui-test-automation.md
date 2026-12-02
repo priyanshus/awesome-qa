@@ -1,4 +1,11 @@
-### Test Automation
+---
+title: UI Test Automation
+description: Resources and tools for UI and end-to-end test automation.
+nav_order: 2
+parent: Automation
+---
+
+# Test Automation
 
 #### Tools
 <details>

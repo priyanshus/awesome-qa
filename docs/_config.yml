@@ -1,0 +1,21 @@
+title: Awesome QA
+description: A curated list of free software testing resources for QA engineers, SDETs and testers, covering test automation, AI and LLM testing, accessibility, mobile, security and more.
+url: https://priyanshus.github.io
+baseurl: /awesome-qa
+
+remote_theme: just-the-docs/just-the-docs
+plugins:
+  - jekyll-remote-theme
+  - jekyll-seo-tag
+  - jekyll-sitemap
+
+search_enabled: true
+heading_anchors: true
+aux_links:
+  GitHub: https://github.com/priyanshus/awesome-qa
+gh_edit_link: true
+gh_edit_link_text: Edit this page on GitHub
+gh_edit_repository: https://github.com/priyanshus/awesome-qa
+gh_edit_branch: master
+gh_edit_source: docs
+gh_edit_view_mode: edit

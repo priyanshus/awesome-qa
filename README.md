@@ -10,6 +10,9 @@
 
 - **Software testing basics**: [what is testing](https://priyanshus.github.io/awesome-qa/#/introduction/what-is-testing), test classifications, test ideas, a tester's responsibilities
 - **Test automation**: test automation strategy, UI test automation, API test automation, performance testing
+- **No-code and low-code testing**
+- **AI and LLM testing**: evaluation frameworks, red teaming, RAG evaluation
+- **Accessibility testing** and **mobile testing**
 - **Exploratory testing**
 - **CI/CD** and continuous testing
 - **Security testing**
@@ -27,11 +30,11 @@
 
 ## Run it locally
 
-The site is a static [Docsify](https://docsify.js.org) site, and the content is plain Markdown in [`docs/`](docs).
+The site is built with [Jekyll](https://jekyllrb.com) and the [Just the Docs](https://just-the-docs.com) theme, and the content is plain Markdown in [`docs/`](docs). GitHub Pages builds it automatically, so you only need Ruby if you want a local preview.
 
 ```sh
-npm install -g docsify-cli
-npm run serve   # http://localhost:3000
+bundle install
+bundle exec jekyll serve --source docs   # http://localhost:4000/awesome-qa/
 ```
 
 ## Contributing
@@ -39,7 +42,7 @@ npm run serve   # http://localhost:3000
 Contributions are welcome. To add a software testing resource:
 
 1. Fork the repo and create a branch.
-2. Add or edit Markdown under `docs/`. New pages need an entry in `docs/_sidebar.md`.
+2. Add or edit Markdown under `docs/`. Each page starts with a small front-matter block (`title`, `description`, `nav_order`); copy one from an existing page.
 3. Keep links working, and add a one-line description for each resource.
 4. Open a pull request.
 
@@ -47,7 +50,7 @@ Contributions are welcome. To add a software testing resource:
 
 - Everyone who shared their experiences and is linked in the resources.
 - Inspired by the [awesome](https://github.com/sindresorhus/awesome) lists.
-- Static site powered by Docsify.
+- Static site powered by Jekyll and Just the Docs.
 
 If you find it useful, give the repo a ⭐ so other testers can find it.
 

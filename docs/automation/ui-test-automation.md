@@ -15,6 +15,7 @@
 * [WebDriver](https://www.selenium.dev/documentation/en/webdriver/) - WebDriver drives a browser natively, as a user would, either locally or on a remote machine using the Selenium server.
 * [Selenide](https://github.com/selenide/selenide) - Selenide is a framework for writing easy*to*read and easy*to*maintain automated tests in Java.
 * [Spock](http://spockframework.org/) - Spock is a testing and specification framework for Java and Groovy applications.
+* [Agent QA](https://github.com/vostride/agent-qa) - Self-improving QA agent for natural-language web and mobile tests with persistent test memory and self-healing flows.
 </details>
 
 <details>

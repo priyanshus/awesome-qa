@@ -44,7 +44,9 @@ Contributions are welcome. To add a software testing resource:
 1. Fork the repo and create a branch.
 2. Add or edit Markdown under `docs/`. Each page starts with a small front-matter block (`title`, `description`, `nav_order`); copy one from an existing page.
 3. Keep links working, and add a one-line description for each resource.
-4. Open a pull request.
+4. Open a pull request and fill in the template. The **"How does it help QAs?"** section is mandatory.
+
+> **Note:** Sorry, this is not a tool directory. We're looking for meaningful articles and essays that help QAs in their role. If you're only sharing another tool, please don't open a PR for it. The one exception: only industry-standard tools get a listing. Thank you for understanding.
 
 ## Credits
 

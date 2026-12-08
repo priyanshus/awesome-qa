@@ -12,6 +12,9 @@ nav_order: 8
 * [Exploratory Testing 3.0](https://www.satisfice.com/blog/archives/1509) - By James Bach and Michael Bolton
 * [Pathway Exploratory Testing](https://thatsthebuffettable.blogspot.com/2017/07/pathway-exploratory-testing.html)
 
+**Practice**
+* [Onboarding observation card](https://kit.chcbz.net/collections/commerce/questionnaire-full-page-capture-handoff.html#onboarding-observation-card) - A fictional screenshot and downloadable TSV for handing off a reproduced failure separately from a passing observation and an untested step.
+
 **Videos**
 * [Understanding Exploratory Testing](https://www.youtube.com/watch?v=I-ItEKt_N_s) - James Bach
 * [No More Fooling Around](https://vimeo.com/41696681) - Agile Testing Days 2011,  Michael Bolton

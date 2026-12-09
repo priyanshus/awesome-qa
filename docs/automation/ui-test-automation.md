@@ -51,3 +51,4 @@ parent: Automation
 
 **Other Useful Resources**
 * [Why Cypress sucks for real test Automation](https://zhiminzhan.medium.com/why-cypress-sucks-for-real-test-automation-part-2-limitations-53c1914acd0d)
+* [Cloudbrowser Browser Sandbox](https://cloudbrowser.tv/browser-sandbox) - Free, temporary cloud-browser guest session for manually checking a public preview or share link with separate browser state before writing an automated UI test; no sign-up required for guest use.

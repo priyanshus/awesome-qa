@@ -8,6 +8,7 @@ parent: Automation
 # API Test Automation
 
 **Tools**
+* [BitDive](https://bitdive.io/) - Zero-code API testing for Java/Kotlin with automatic mock generation
 * [RestAssured](https://github.com/rest-assured/rest-assured)
 * [Karate](https://github.com/intuit/karate)
 * [Httpie](https://github.com/httpie/httpie) - CLI Tool

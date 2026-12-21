@@ -51,3 +51,4 @@ parent: Automation
 
 **Other Useful Resources**
 * [Why Cypress sucks for real test Automation](https://zhiminzhan.medium.com/why-cypress-sucks-for-real-test-automation-part-2-limitations-53c1914acd0d)
+* [GoodDeal](https://delta-qa.com/playground/) - Free demo store for practising end-to-end UI automation, with example tests in six languages.

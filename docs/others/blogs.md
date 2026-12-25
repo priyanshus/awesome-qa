@@ -1,3 +1,9 @@
+---
+title: Blogs
+description: Software testing blogs worth following.
+nav_order: 14
+---
+
 # Awesome Blogs to Follow
 
 

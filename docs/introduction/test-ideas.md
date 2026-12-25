@@ -1,8 +1,15 @@
-## Test Ideas
+---
+title: Test Ideas
+description: Heuristics, mind maps and examples to help you come up with better test ideas.
+nav_order: 3
+parent: Introduction
+---
+
+# Test Ideas
 
 <blockquote class="twitter-tweet"><p lang="nl" dir="ltr">QA Engineer walks into a bar. Orders a beer. Orders 0 beers. Orders 999999999 beers. Orders a lizard. Orders -1 beers. Orders a sfdeljknesv.</p>&mdash; Bill Sempf (@sempf) <a href="https://twitter.com/sempf/status/514473420277694465?ref_src=twsrc%5Etfw">September 23, 2014</a></blockquote> <script async src="https://platform.twitter.com/widgets.js" charset="utf-8"></script> 
 
-![](../_media/test-ideas-mindmap.png)
+![]({{ "/assets/images/test-ideas-mindmap.png" | relative_url }})
 
 
 #### Must Read
@@ -22,4 +29,4 @@
 
 
 ## 2FA/OTP Testing Ideas
-![](../_media/test-ideas-for-2fa.png)
+![]({{ "/assets/images/test-ideas-for-2fa.png" | relative_url }})

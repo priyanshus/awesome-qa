@@ -1,4 +1,11 @@
-### Test Automation
+---
+title: UI Test Automation
+description: Resources and tools for UI and end-to-end test automation.
+nav_order: 2
+parent: Automation
+---
+
+# Test Automation
 
 #### Tools
 <details>
@@ -15,7 +22,7 @@
 * [WebDriver](https://www.selenium.dev/documentation/en/webdriver/) - WebDriver drives a browser natively, as a user would, either locally or on a remote machine using the Selenium server.
 * [Selenide](https://github.com/selenide/selenide) - Selenide is a framework for writing easy*to*read and easy*to*maintain automated tests in Java.
 * [Spock](http://spockframework.org/) - Spock is a testing and specification framework for Java and Groovy applications.
-* [Kane CLI](https://www.testmuai.com/kane-cli/) - Kane CLI runs browser tests described in natural language from the terminal, with no selectors to maintain and shareable evidence for every run.
+* [Agent QA](https://github.com/vostride/agent-qa) - Self-improving QA agent for natural-language web and mobile tests with persistent test memory and self-healing flows.
 </details>
 
 <details>

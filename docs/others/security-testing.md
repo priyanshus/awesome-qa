@@ -1,4 +1,10 @@
-### Security Testing
+---
+title: Security Testing
+description: Starter resources, cheatsheets and videos for security testing and bug bounty.
+nav_order: 9
+---
+
+# Security Testing
 
 **Starter Zone**
 * [The Bug Hunters Methodology v3](https://docs.google.com/presentation/d/1R-3eqlt31sL7_rj2f1_vGEqqb7hcx4vxX_L7E23lJVo/edit#slide=id.p)

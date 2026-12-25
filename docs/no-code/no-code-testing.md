@@ -9,6 +9,7 @@ nav_order: 4
 **Tools**
 * [Katalon](https://katalon.com/): low-code web, API, mobile and desktop testing
 * [testRigor](https://testrigor.com/): write end-to-end tests in plain English
+* [Kane CLI](https://www.testmuai.com/kane-cli/): run browser tests described in plain English from the terminal
 * [mabl](https://www.mabl.com/): low-code test automation with auto-healing
 * [Ghost Inspector](https://ghostinspector.com/): record and replay browser tests
 * [Playwright Codegen](https://playwright.dev/docs/codegen): generate tests by recording interactions

@@ -20,6 +20,7 @@ parent: Introduction
 * [Big list of Naughty Strings](https://github.com/minimaxir/big-list-of-naughty-strings/blob/master/blns.txt)
 * [QA walks into a Bar](https://www.sempf.net/post/On-Testing1)
 * [HICCUPPSF - Test Oracle](https://www.developsense.com/blog/2010/05/transpection-transpected/)
+* [Seven characters took more room than ten](https://locin.dev/blog/seven-characters) - Try the same Japanese label with and without a language tag to see how a font change can make it overflow.
 
 ## Regression Testing Ideas
 

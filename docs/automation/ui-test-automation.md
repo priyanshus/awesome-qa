@@ -51,3 +51,4 @@ parent: Automation
 
 **Other Useful Resources**
 * [Why Cypress sucks for real test Automation](https://zhiminzhan.medium.com/why-cypress-sucks-for-real-test-automation-part-2-limitations-53c1914acd0d)
+* [Playwright cart exercise](https://agentparts.dev/guides/browser-automation/#cart-test) - Reproduce two tabs sharing a cart, then check how separate contexts, button names and a quantity check prevent test failures and duplicate clicks.

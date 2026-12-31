@@ -19,6 +19,7 @@
 **Guides**
 * [Anthropic: Define success criteria and build evaluations](https://docs.anthropic.com/en/docs/test-and-evaluate/develop-tests)
 * [OpenAI Evals](https://github.com/openai/evals)
+* [Same score, nine different redirect decisions](https://quicksummit.net/ai-redirect-matching) - Reverse the order of candidate products and check which matches change even when total accuracy stays the same.
 
 **Using AI for testing**
 * [Playwright MCP](https://github.com/microsoft/playwright-mcp): let AI agents drive a browser

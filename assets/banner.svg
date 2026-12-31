@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="300" viewBox="0 0 1200 300" role="img" aria-label="Awesome QA">
+  <defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0f172a"/><stop offset="1" stop-color="#1e3a8a"/></linearGradient></defs>
+  <rect width="1200" height="300" rx="24" fill="url(#g)"/>
+  <circle cx="1040" cy="150" r="70" fill="none" stroke="#38bdf8" stroke-width="14"/>
+  <path d="M1000 150l28 28 56-60" fill="none" stroke="#4ade80" stroke-width="16" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M1092 202l50 50" stroke="#38bdf8" stroke-width="16" stroke-linecap="round"/>
+  <text x="80" y="140" font-family="Helvetica, Arial, sans-serif" font-size="84" font-weight="700" fill="#fff">Awesome QA</text>
+  <text x="84" y="200" font-family="Helvetica, Arial, sans-serif" font-size="30" fill="#bae6fd">Curated software testing &amp; quality engineering resources</text>
+</svg>

@@ -1,12 +1,6 @@
----
-title: AI & LLM Testing
-description: Tools and guides for evaluating, testing and red teaming LLM and RAG applications.
-nav_order: 5
----
-
 # AI & LLM Testing
 
-**Evaluation Frameworks**
+**Evaluation frameworks**
 * [promptfoo](https://www.promptfoo.dev/docs/intro/): test prompts, models and RAG pipelines from the CLI or CI
 * [DeepEval](https://docs.confident-ai.com/): pytest-style unit tests for LLM outputs
 * [Ragas](https://docs.ragas.io/): metrics for evaluating RAG pipelines
@@ -26,5 +20,5 @@ nav_order: 5
 * [Anthropic: Define success criteria and build evaluations](https://docs.anthropic.com/en/docs/test-and-evaluate/develop-tests)
 * [OpenAI Evals](https://github.com/openai/evals)
 
-**Using AI for Testing**
+**Using AI for testing**
 * [Playwright MCP](https://github.com/microsoft/playwright-mcp): let AI agents drive a browser

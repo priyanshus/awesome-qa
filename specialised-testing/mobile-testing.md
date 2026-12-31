@@ -1,12 +1,6 @@
----
-title: Mobile Testing
-description: Mobile test automation frameworks and device clouds: Appium, Maestro, Espresso, XCUITest.
-nav_order: 7
----
-
 # Mobile Testing
 
-**Automation Frameworks**
+**Automation frameworks and clouds**
 * [Appium](https://appium.io/docs/en/latest/): cross-platform mobile automation
 * [Maestro](https://maestro.mobile.dev/): simple YAML-based mobile UI tests
 * [Espresso](https://developer.android.com/training/testing/espresso): Android UI testing

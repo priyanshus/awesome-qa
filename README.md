@@ -1,59 +1,72 @@
-# Awesome QA: Curated Software Testing & QA Resources
+<div align="center">
 
-> A curated list of free software testing resources: test automation, exploratory testing, API and performance testing, CI/CD, security testing, books and blogs for QA engineers and testers.
+<img src="assets/banner.svg" alt="Awesome QA: curated software testing resources" width="100%">
 
-### 👉 [Browse Awesome QA](https://priyanshus.github.io/awesome-qa)
+<h1>Awesome QA</h1>
 
-**Awesome QA** is an open-source, community-driven collection of links, articles, tutorials, tools, books and blogs for software testers, QA engineers, SDETs and developers who care about quality. It isn't tied to a specific role or tech stack, so it works for beginners learning the basics of software testing and for experienced engineers building a test automation strategy.
+<p><b>A curated list of free software testing resources</b><br>
+test automation · exploratory testing · API &amp; performance · AI &amp; LLM testing · accessibility · mobile · security</p>
 
-## Topics covered
+<p>
+<a href="https://github.com/priyanshus/awesome-qa/stargazers"><img src="https://img.shields.io/github/stars/priyanshus/awesome-qa?style=for-the-badge&logo=github" alt="GitHub stars"></a>
+<a href="https://github.com/priyanshus/awesome-qa/pulls"><img src="https://img.shields.io/badge/PRs-welcome-brightgreen?style=for-the-badge" alt="PRs welcome"></a>
+<a href="https://github.com/sindresorhus/awesome"><img src="https://img.shields.io/badge/awesome-list-fc60a8?style=for-the-badge" alt="Awesome list"></a>
+</p>
 
-- **Software testing basics**: [what is testing](https://priyanshus.github.io/awesome-qa/#/introduction/what-is-testing), test classifications, test ideas, a tester's responsibilities
-- **Test automation**: test automation strategy, UI test automation, API test automation, performance testing
-- **No-code and low-code testing**
-- **AI and LLM testing**: evaluation frameworks, red teaming, RAG evaluation
-- **Accessibility testing** and **mobile testing**
-- **Exploratory testing**
-- **CI/CD** and continuous testing
-- **Security testing**
-- **Agile testing**
-- **Critical thinking** for testers
-- **Books and blogs** on software testing and quality engineering
-- **Testing in production**
+<h3>⭐ Found this useful? <a href="https://github.com/priyanshus/awesome-qa">Give it a star</a> so other testers can find it.</h3>
 
-## Who is it for?
+</div>
 
-- Manual testers moving into test automation
-- QA engineers and SDETs looking for learning material
-- Developers who want to write better tests
-- Teams building a quality engineering practice
+**Awesome QA** is an open-source, community-driven collection of links, articles, tutorials, tools, books and blogs for software testers, QA engineers, SDETs and developers who care about quality. It isn't tied to a specific role or tech stack, so it works for beginners and for experienced engineers building a test automation strategy.
 
-## Run it locally
+## Topics
 
-The site is built with [Jekyll](https://jekyllrb.com) and the [Just the Docs](https://just-the-docs.com) theme, and the content is plain Markdown in [`docs/`](docs). GitHub Pages builds it automatically, so you only need Ruby if you want a local preview.
 
-```sh
-bundle install
-bundle exec jekyll serve --source docs   # http://localhost:4000/awesome-qa/
-```
+**Fundamentals**
+
+* [What is Testing?](fundamentals/what-is-testing.md)
+* [Tester's Responsibilities](fundamentals/testers-responsibilities.md)
+* [Test Classifications](fundamentals/test-classifications.md)
+* [Test Ideas](fundamentals/test-ideas.md)
+
+**Test Automation**
+
+* [Test Automation Strategy](test-automation/test-automation-strategy.md)
+* [UI & Unit Test Tools](test-automation/ui-and-unit-test-tools.md)
+* [API Testing](test-automation/api-testing.md)
+* [Performance Testing](test-automation/performance-testing.md)
+* [No-Code & Low-Code Testing](test-automation/no-code-and-low-code-testing.md)
+
+**Specialised Testing**
+
+* [AI & LLM Testing](specialised-testing/ai-and-llm-testing.md)
+* [Accessibility Testing](specialised-testing/accessibility-testing.md)
+* [Mobile Testing](specialised-testing/mobile-testing.md)
+* [Security Testing](specialised-testing/security-testing.md)
+
+**Practices**
+
+* [Exploratory Testing](practices/exploratory-testing.md)
+* [Agile Testing](practices/agile-testing.md)
+* [Testing in Production](practices/testing-in-production.md)
+* [Critical Thinking](practices/critical-thinking.md)
+
+**Books & Blogs**
+
+* [Books](resources/books.md)
+* [Blogs](resources/blogs.md)
 
 ## Contributing
 
-Contributions are welcome. To add a software testing resource:
+Contributions are welcome. Fork the repo, add your link to the right topic page with a one-line description, keep links working, and open a pull request using the template. The **"How does it help QAs?"** section is mandatory.
 
-1. Fork the repo and create a branch.
-2. Add or edit Markdown under `docs/`. Each page starts with a small front-matter block (`title`, `description`, `nav_order`); copy one from an existing page.
-3. Keep links working, and add a one-line description for each resource.
-4. Open a pull request and fill in the template. The **"How does it help QAs?"** section is mandatory.
-
-> **Note:** Sorry, this is not a tool directory. We're looking for meaningful articles and essays that help QAs in their role. If you're only sharing another tool, please don't open a PR for it. The one exception: only industry-standard tools get a listing. Thank you for understanding.
+> **Note:** This is not a tool directory. We're looking for meaningful articles and essays that help QAs in their role. Only industry-standard tools get a listing.
 
 ## Credits
 
 - Everyone who shared their experiences and is linked in the resources.
 - Inspired by the [awesome](https://github.com/sindresorhus/awesome) lists.
-- Static site powered by Jekyll and Just the Docs.
 
-If you find it useful, give the repo a ⭐ so other testers can find it.
+<p align="center">If this list helped you, please <a href="https://github.com/priyanshus/awesome-qa">⭐ star the repo</a>. It's the easiest way to support it.</p>
 
 **Topics:** `awesome` `awesome-list` `qa` `software-testing` `test-automation` `quality-assurance` `sdet` `exploratory-testing` `api-testing` `performance-testing`

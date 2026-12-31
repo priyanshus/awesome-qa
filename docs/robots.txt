@@ -1,4 +1,0 @@
-User-agent: *
-Allow: /
-
-Sitemap: https://priyanshus.github.io/awesome-qa/sitemap.xml

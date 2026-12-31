@@ -1,7 +1,8 @@
 ---
 title: Critical Thinking
 description: Critical thinking resources for testers.
-nav_order: 11
+nav_order: 2
+parent: Testing Practices
 ---
 
 # Critical Thinking

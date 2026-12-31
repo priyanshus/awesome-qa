@@ -1,7 +1,8 @@
 ---
 title: Blogs
 description: Software testing blogs worth following.
-nav_order: 14
+nav_order: 2
+parent: Reading
 ---
 
 # Awesome Blogs to Follow

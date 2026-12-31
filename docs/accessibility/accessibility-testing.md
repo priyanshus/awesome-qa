@@ -1,7 +1,8 @@
 ---
 title: Accessibility Testing
 description: WCAG standards and tools such as axe, Lighthouse and screen readers for accessibility testing.
-nav_order: 6
+nav_order: 1
+parent: Specialized Testing
 ---
 
 # Accessibility Testing

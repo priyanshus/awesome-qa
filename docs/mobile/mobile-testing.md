@@ -1,7 +1,8 @@
 ---
 title: Mobile Testing
 description: Mobile test automation frameworks and device clouds: Appium, Maestro, Espresso, XCUITest.
-nav_order: 7
+nav_order: 2
+parent: Specialized Testing
 ---
 
 # Mobile Testing

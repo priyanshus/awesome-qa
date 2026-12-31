@@ -1,7 +1,8 @@
 ---
 title: Agile Testing
 description: Resources on testing in agile teams.
-nav_order: 10
+nav_order: 3
+parent: Testing Practices
 ---
 
 # Agile

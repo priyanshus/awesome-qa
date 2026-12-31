@@ -1,7 +1,8 @@
 ---
 title: Exploratory Testing
 description: Learn exploratory testing: sessions, charters and heuristics.
-nav_order: 8
+nav_order: 1
+parent: Testing Practices
 ---
 
 # Exploratory Testing

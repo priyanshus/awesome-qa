@@ -19,6 +19,7 @@
 **Guides**
 * [Anthropic: Define success criteria and build evaluations](https://docs.anthropic.com/en/docs/test-and-evaluate/develop-tests)
 * [OpenAI Evals](https://github.com/openai/evals)
+* [Checking agent booking confirmations](https://github.com/neomundi-io/neomundi-use-cases/tree/main/evidence/n8n-neomundi-reservations): compare an assistant’s confirmation against the booking ledger and inspect both missed errors and false alerts.
 
 **Using AI for testing**
 * [Playwright MCP](https://github.com/microsoft/playwright-mcp): let AI agents drive a browser

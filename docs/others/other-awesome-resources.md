@@ -1,7 +1,8 @@
 ---
 title: Testing in Production
 description: Resources on testing in production, fault injection and safe releases.
-nav_order: 13
+nav_order: 4
+parent: Testing Practices
 ---
 
 # Testing in Production

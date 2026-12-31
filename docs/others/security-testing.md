@@ -1,7 +1,8 @@
 ---
 title: Security Testing
 description: Starter resources, cheatsheets and videos for security testing and bug bounty.
-nav_order: 9
+nav_order: 3
+parent: Specialized Testing
 ---
 
 # Security Testing

@@ -1,7 +1,8 @@
 ---
 title: AI & LLM Testing
 description: Tools and guides for evaluating, testing and red teaming LLM and RAG applications.
-nav_order: 5
+nav_order: 1
+parent: Modern Testing
 ---
 
 # AI & LLM Testing

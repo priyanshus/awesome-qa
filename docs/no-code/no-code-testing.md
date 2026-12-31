@@ -1,7 +1,8 @@
 ---
 title: No-Code Testing
 description: No-code and low-code test automation tools such as Katalon, testRigor and mabl.
-nav_order: 4
+nav_order: 2
+parent: Modern Testing
 ---
 
 # No-Code & Low-Code Testing
